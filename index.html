@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru" data-live="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gotow: сайт для бизнеса из одной ссылки</title>
+    <meta
+      name="description"
+      content="Разбор проекта: сервис собирает сайт кофейни, салона или магазина из страницы ВКонтакте, карточки на карте или старого сайта."
+    />
+    <meta property="og:title" content="Gotow: сайт для бизнеса из одной ссылки" />
+    <meta property="og:description" content="Разбор проекта: как устроен сервис сайтов." />
+    <meta property="og:image" content="https://zinnur01.github.io/gotow-about/img/og.jpg" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-site="coffee">
+    <header class="wrap">
+      <img src="gotow-wordmark.svg" alt="Gotow" height="28" />
+      <a href="https://zinnur01.github.io/">Другие проекты</a>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <h1>Сайт для бизнеса из одной ссылки</h1>
+        <p>
+          Владелец кофейни присылает страницу ВКонтакте, карточку на карте или старый сайт. Gotow
+          забирает оттуда цены, фото и часы работы и собирает новый сайт, который владелец потом
+          правит сам.
+        </p>
+        <p class="role soon">Сейчас проект готовится к запуску.</p>
+        <p class="live"><a class="btn" href="https://gotow.ru">Открыть gotow.ru</a></p>
+      </section>
+
+      <section class="same">
+        <div class="wrap">
+          <h2>Код один, меняются только данные</h2>
+          <p class="lead">
+            Под клиента не пишется ни строчки. Сайт целиком описан в JSON, а рисует его общая
+            библиотека блоков. Переключите бизнес и сравните данные с готовым сайтом.
+          </p>
+          <fieldset class="pick">
+            <legend class="sr">Бизнес</legend>
+            <label
+              ><input type="radio" name="site" value="coffee" checked /><span>Кофейня</span></label
+            ><label><input type="radio" name="site" value="barber" /><span>Барбершоп</span></label
+            ><label><input type="radio" name="site" value="nails" /><span>Маникюр</span></label>
+          </fieldset>
+          <div class="pair">
+            <pre tabindex="0" aria-label="Данные сайта"><code data-code></code></pre>
+            <figure>
+              <img
+                data-shot
+                src="img/coffee.webp"
+                alt="Сайт кофейни «Зерно и пар»"
+                width="1280"
+                height="800"
+              />
+              <figcaption>
+                <span data-name>«Зерно и пар»</span>, бизнес вымышленный.
+                <a class="live" data-demo href="https://demo-coffee.gotow.ru">Открыть сайт</a>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>Как ссылка становится сайтом</h2>
+        <ol class="path">
+          <li>
+            <h3>Собираем</h3>
+            <p>
+              Для каждого источника свой импортёр. На выходе у всех один формат: услуги, цены, фото,
+              адреса, часы.
+            </p>
+          </li>
+          <li>
+            <h3>Заполняем</h3>
+            <p>
+              Языковая модель пишет тексты в готовые поля. Если она недоступна, работают шаблоны
+              ниши.
+            </p>
+          </li>
+          <li>
+            <h3>Проверяем</h3>
+            <p>
+              Данные проходят строгую схему. Ошибка останавливает сборку, и сломанная страница не
+              выходит.
+            </p>
+          </li>
+          <li>
+            <h3>Публикуем</h3>
+            <p>Сборка идёт в очереди и отдаёт готовый HTML. Любую прошлую версию можно вернуть.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap shots">
+        <figure>
+          <img
+            src="img/editor.webp"
+            alt="Редактор: сайт кофейни и панель палитр"
+            width="1440"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>
+            <h3>Редактор на самом сайте</h3>
+            <p>
+              Владелец нажимает на текст, цену или фото и меняет их на месте. Можно сменить палитру,
+              а читаемый цвет текста подберёт движок.
+            </p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="img/order.webp"
+            alt="Страница возможностей: заказ с датой, временем и промокодом"
+            width="1280"
+            height="800"
+            loading="lazy"
+          />
+          <figcaption>
+            <h3>Заказ, который можно настроить</h3>
+            <p>
+              Самовывоз, доставка, дата, время по часам работы точки, промокоды. Лишнее поле
+              выключается, и на сайте его больше нет.
+            </p>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="wrap">
+        <h2>Решения, на которых всё держится</h2>
+        <dl class="why">
+          <div>
+            <dt>Модель не пишет HTML</dt>
+            <dd>
+              Она заполняет поля, и каждое проверяет схема. Сломать вёрстку или добавить свой скрипт
+              она не может.
+            </dd>
+          </div>
+          <div>
+            <dt>Цену считает сервер</dt>
+            <dd>
+              Если товар подорожал, пока покупатель оформлял заказ, сайт покажет новую сумму и
+              попросит подтвердить.
+            </dd>
+          </div>
+          <div>
+            <dt>Один расчёт на двоих</dt>
+            <dd>
+              Калькулятор и интервалы получения считает один и тот же код в браузере и на сервере.
+              Поэтому покупатель и владелец видят одну сумму.
+            </dd>
+          </div>
+          <div>
+            <dt>Телефоны клиентов остаются внутри</dt>
+            <dd>
+              Заявки не попадают в языковую модель. Их получает только владелец и система учёта,
+              которую он сам подключил.
+            </dd>
+          </div>
+          <div>
+            <dt>Карта без чужой рекламы</dt>
+            <dd>
+              Вместо виджета сайт показывает свой участок OpenStreetMap в цветах сайта. Он
+              бесплатный и загружается, когда до него долистали.
+            </dd>
+          </div>
+          <div>
+            <dt>Повторная отправка безопасна</dt>
+            <dd>
+              Связь пропала, человек нажал ещё раз. Второй заявки не появится: у каждой отправки
+              свой номер.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="wrap stack">
+        <h2>На чём сделано</h2>
+        <ul>
+          <li><b>Сайты</b> Astro, статический HTML</li>
+          <li><b>Сервер</b> TypeScript, Node.js, Fastify, очередь сборок</li>
+          <li><b>Данные</b> PostgreSQL, Drizzle, Zod</li>
+          <li><b>Тексты</b> Ollama, модель работает на своём компьютере</li>
+          <li><b>Обмен</b> 1С, Битрикс24, amoCRM, вебхуки</li>
+          <li><b>Проверки</b> Vitest, Playwright, GitHub Actions</li>
+        </ul>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p>
+        Нужен похожий проект или разработчик? Контакты есть
+        <a href="https://zinnur01.github.io/">на моей странице</a>.
+      </p>
+      <p class="small">Код закрыт. Фото на примерах: Unsplash.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
